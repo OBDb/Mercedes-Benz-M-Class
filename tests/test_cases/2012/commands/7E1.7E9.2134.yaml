@@ -1,0 +1,27 @@
+command_id: 7E1.7E9.2134
+test_cases:
+- expected_values:
+    ML_ATF_T_VAR_3: 68.2
+  response: |-
+    7E9100D613437D11375
+    7E921FFFF0D360702AA
+- expected_values:
+    ML_ATF_T_VAR_3: 66.3
+  response: |-
+    7E9100D613437FD137D
+    7E921FFFF0D36070297
+- expected_values:
+    ML_ATF_T_VAR_3: 66.9
+  response: |-
+    7E9100D6134382F1377
+    7E921FFFF0D3407029D
+- expected_values:
+    ML_ATF_T_VAR_3: 65.4
+  response: |-
+    7E9100D61343841137F
+    7E921FFFF0D3307028E
+- expected_values:
+    ML_ATF_T_VAR_3: 67.2
+  response: |-
+    7E9100D61343867137A
+    7E921FFFF0D330702A0
