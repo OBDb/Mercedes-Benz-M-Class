@@ -1,6 +1,11 @@
 command_id: 7E1.7E9.2134
 test_cases:
 - expected_values:
+    ML_ATF_T_VAR_3: 44.4
+  response: |-
+    7E9100D61343773137D
+    7E921FFFF07C80901BC
+- expected_values:
     ML_ATF_T_VAR_3: 14.3
   response: |-
     7E9100D613437B81385
